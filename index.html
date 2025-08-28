@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Teen Study Buddy — 3D</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Fast 3D particle burst container -->
+  <div id="burst"></div>
+
+  <header class="hero scene">
+    <h1 class="hero-title layer-pop">📚 Teen Study Buddy</h1>
+    <p class="hero-sub layer-pop">"Believe in yourself! 💪","Small steps lead to success 🚀","Stay positive ✨","Don’t give up ⏳"
+ ,"Focus on progress 🎯",  "Dream big, start small, act now! 🌟",  "You are stronger than you think! 💪", 
+ "Consistency is the key to mastery. 🗝️",
+</p>
+    <button class="cta layer-pop" id="replay">Replay 3D Intro</button>
+  </header>
+
+  <main class="grid scene">
+    <!-- Pomodoro -->
+    <section class="card" data-tilt>
+      <div class="card-inner">
+        <h2>⏳ Pomodoro Timer</h2>
+        <p id="timer">25:00</p>
+        <div class="btns">
+          <button onclick="startTimer()">Start</button>
+          <button onclick="resetTimer()">Reset</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quotes -->
+    <section class="card" data-tilt>
+      <div class="card-inner">
+        <h2>💡 Motivational Quote</h2>
+        <p id="quote">Click below for motivation!</p>
+        <button onclick="newQuote()">New Quote</button>
+      </div>
+    </section>
+
+    <!-- Notes -->
+    <section class="card" data-tilt>
+      <div class="card-inner">
+        <h2>📝 Notes</h2>
+        <textarea id="notes" placeholder="Write your notes here..."></textarea>
+        <button onclick="saveNotes()">Save Notes</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="scene">
+    <p class="layer-pop">Made with ❤️ by Juboraj Islam Ratul | Helping Teens 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
